@@ -1,0 +1,876 @@
+{
+  "white": {
+    "file": "white sheep gif.GIF",
+    "sha256": "0e2405ec243bc5c3a104c0277087ad55776fffc10c26fd882245004f2908e876",
+    "size": [
+      3066,
+      1730
+    ],
+    "frame_count": 13,
+    "loop": 0,
+    "total_ms": 6500,
+    "blocks": [
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 255,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      }
+    ],
+    "frames": [
+      {
+        "index": 1,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 8,
+        "large_components": 7,
+        "areas": [
+          113261,
+          113144,
+          79262,
+          61354,
+          60279,
+          59938,
+          51217
+        ]
+      },
+      {
+        "index": 2,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          121489,
+          89853,
+          89833,
+          70120,
+          63280,
+          55106,
+          47678
+        ]
+      },
+      {
+        "index": 3,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 9,
+        "large_components": 7,
+        "areas": [
+          120590,
+          113759,
+          73229,
+          65537,
+          57653,
+          54598,
+          50587
+        ]
+      },
+      {
+        "index": 4,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 8,
+        "large_components": 7,
+        "areas": [
+          113520,
+          100767,
+          73596,
+          71078,
+          63628,
+          62350,
+          54322
+        ]
+      },
+      {
+        "index": 5,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          122384,
+          96647,
+          87875,
+          63403,
+          61705,
+          59430,
+          45148
+        ]
+      },
+      {
+        "index": 6,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          114539,
+          109353,
+          71905,
+          67553,
+          60295,
+          57219,
+          55537
+        ]
+      },
+      {
+        "index": 7,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 8,
+        "large_components": 7,
+        "areas": [
+          126974,
+          106094,
+          81003,
+          71866,
+          69798,
+          62643,
+          60903
+        ]
+      },
+      {
+        "index": 8,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          123187,
+          96816,
+          85739,
+          70831,
+          63090,
+          56906,
+          44529
+        ]
+      },
+      {
+        "index": 9,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 6,
+        "large_components": 6,
+        "areas": [
+          129944,
+          115488,
+          105117,
+          65957,
+          58402,
+          52042
+        ]
+      },
+      {
+        "index": 10,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          126735,
+          109587,
+          79805,
+          74176,
+          66667,
+          57585,
+          56047
+        ]
+      },
+      {
+        "index": 11,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          121827,
+          93493,
+          86178,
+          64142,
+          63260,
+          62755,
+          46474
+        ]
+      },
+      {
+        "index": 12,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 11,
+        "large_components": 7,
+        "areas": [
+          117115,
+          109462,
+          70487,
+          68771,
+          61591,
+          57837,
+          51741
+        ]
+      },
+      {
+        "index": 13,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 10,
+        "large_components": 6,
+        "areas": [
+          128206,
+          126903,
+          107302,
+          80541,
+          69375,
+          62697
+        ]
+      }
+    ]
+  },
+  "blue": {
+    "file": "blue sheep gif.GIF",
+    "sha256": "68e95faa0b3c60eca04a062da2b40a4ec208e4feb677bbfce7955168a550cb0e",
+    "size": [
+      3066,
+      1730
+    ],
+    "frame_count": 13,
+    "loop": 0,
+    "total_ms": 6500,
+    "blocks": [
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      },
+      {
+        "delay_ms": 500,
+        "disposal": 2,
+        "transparent": true,
+        "transparent_index": 254,
+        "rect": [
+          0,
+          0,
+          3066,
+          1730
+        ]
+      }
+    ],
+    "frames": [
+      {
+        "index": 1,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 8,
+        "large_components": 7,
+        "areas": [
+          113261,
+          113144,
+          79262,
+          61354,
+          60279,
+          59963,
+          51217
+        ]
+      },
+      {
+        "index": 2,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          121489,
+          89853,
+          89833,
+          70120,
+          63280,
+          55106,
+          47678
+        ]
+      },
+      {
+        "index": 3,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 9,
+        "large_components": 7,
+        "areas": [
+          120590,
+          113759,
+          73229,
+          65537,
+          57653,
+          54598,
+          50587
+        ]
+      },
+      {
+        "index": 4,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 8,
+        "large_components": 7,
+        "areas": [
+          113520,
+          100767,
+          73596,
+          71078,
+          63628,
+          62350,
+          54322
+        ]
+      },
+      {
+        "index": 5,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          122384,
+          96647,
+          87875,
+          63403,
+          61705,
+          59430,
+          45148
+        ]
+      },
+      {
+        "index": 6,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          114539,
+          109353,
+          71905,
+          67553,
+          60295,
+          57219,
+          55537
+        ]
+      },
+      {
+        "index": 7,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 8,
+        "large_components": 7,
+        "areas": [
+          126974,
+          106094,
+          81003,
+          71866,
+          69798,
+          62643,
+          60903
+        ]
+      },
+      {
+        "index": 8,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          123187,
+          96816,
+          85739,
+          70831,
+          63090,
+          56906,
+          44529
+        ]
+      },
+      {
+        "index": 9,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 6,
+        "large_components": 6,
+        "areas": [
+          129944,
+          115488,
+          105117,
+          65957,
+          58402,
+          52042
+        ]
+      },
+      {
+        "index": 10,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          126735,
+          109587,
+          79805,
+          74176,
+          66667,
+          57585,
+          56047
+        ]
+      },
+      {
+        "index": 11,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 7,
+        "large_components": 7,
+        "areas": [
+          121827,
+          93493,
+          86178,
+          64142,
+          63260,
+          62755,
+          46474
+        ]
+      },
+      {
+        "index": 12,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 11,
+        "large_components": 7,
+        "areas": [
+          117115,
+          109462,
+          70487,
+          68771,
+          61591,
+          57837,
+          51741
+        ]
+      },
+      {
+        "index": 13,
+        "alpha_values": [
+          0,
+          255
+        ],
+        "components": 10,
+        "large_components": 6,
+        "areas": [
+          128206,
+          126903,
+          107302,
+          80541,
+          69375,
+          62697
+        ]
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "frame": 1,
+      "iou": 0.999953573106572,
+      "different_alpha_pixels": 25
+    },
+    {
+      "frame": 2,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 3,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 4,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 5,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 6,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 7,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 8,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 9,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 10,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 11,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 12,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    },
+    {
+      "frame": 13,
+      "iou": 1.0,
+      "different_alpha_pixels": 0
+    }
+  ],
+  "loop_alpha_iou": 0.6629106929510156
+}

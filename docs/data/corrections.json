@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "coordinateSystem": "source pixels, 3066 x 1730, frames zero-based",
+  "frames": {
+    "8": {
+      "cuts": [
+        [
+          [
+            400,
+            769
+          ],
+          [
+            600,
+            769
+          ]
+        ]
+      ],
+      "note": "Visible contact between upper sheep hind hoof and lower sheep head; operator split, review required"
+    },
+    "12": {
+      "cuts": [
+        [
+          [
+            530,
+            665
+          ],
+          [
+            590,
+            680
+          ]
+        ]
+      ],
+      "note": "Visible hoof/ear contact; operator split, review required"
+    }
+  }
+}

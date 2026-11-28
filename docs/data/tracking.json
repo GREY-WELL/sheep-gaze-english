@@ -1,0 +1,1646 @@
+{
+  "method": "ellipse angular order + joint rotation, explicit contact cuts",
+  "frames": [
+    {
+      "index": 0,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-00.png",
+      "blue": "assets/processed/blue-play-00.png",
+      "labels": "assets/processed/labels-00.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            462.6050334849757,
+            825.1768943905344
+          ],
+          "bbox": [
+            346,
+            634,
+            592,
+            1057
+          ],
+          "area": 51217,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            799.4500240548118,
+            493.94469052240413
+          ],
+          "bbox": [
+            583,
+            355,
+            1031,
+            682
+          ],
+          "area": 60280,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            1533.707549630016,
+            363.18380219708575
+          ],
+          "bbox": [
+            1284,
+            243,
+            1774,
+            541
+          ],
+          "area": 61354,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            2239.1416206660774,
+            551.9306405616798
+          ],
+          "bbox": [
+            2031,
+            436,
+            2436,
+            722
+          ],
+          "area": 59963,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            2478.542491988595,
+            912.9058817592289
+          ],
+          "bbox": [
+            2248,
+            761,
+            2674,
+            1085
+          ],
+          "area": 79262,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            1838.9987992336285,
+            1248.6968594661887
+          ],
+          "bbox": [
+            1515,
+            1067,
+            2117,
+            1477
+          ],
+          "area": 113261,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            948.9445750547974,
+            1169.204261825638
+          ],
+          "bbox": [
+            644,
+            966,
+            1276,
+            1402
+          ],
+          "area": 113144,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0,
+      "assignment_margin": 1,
+      "cut_reassigned_pixels": 1
+    },
+    {
+      "index": 1,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-01.png",
+      "blue": "assets/processed/blue-play-01.png",
+      "labels": "assets/processed/labels-01.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            534.1412913294378,
+            710.423910282002
+          ],
+          "bbox": [
+            415,
+            517,
+            690,
+            945
+          ],
+          "area": 55106,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            1052.159386852086,
+            443.95549936788876
+          ],
+          "bbox": [
+            848,
+            293,
+            1285,
+            615
+          ],
+          "area": 63280,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            1822.418240159726,
+            407.24589275527666
+          ],
+          "bbox": [
+            1547,
+            287,
+            2063,
+            566
+          ],
+          "area": 70120,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            2418.2771718612357,
+            650.3336968832585
+          ],
+          "bbox": [
+            2293,
+            521,
+            2551,
+            807
+          ],
+          "area": 47678,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            2324.406053454744,
+            1035.3667694499793
+          ],
+          "bbox": [
+            2071,
+            872,
+            2549,
+            1286
+          ],
+          "area": 89833,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            1518.506868934636,
+            1283.5673270831105
+          ],
+          "bbox": [
+            1172,
+            1124,
+            1829,
+            1513
+          ],
+          "area": 121489,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            705.6275694745863,
+            1103.3697706253547
+          ],
+          "bbox": [
+            509,
+            880,
+            915,
+            1353
+          ],
+          "area": 89853,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.28307533612387425,
+      "assignment_margin": 5.538754697714631,
+      "cut_reassigned_pixels": 0
+    },
+    {
+      "index": 2,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-02.png",
+      "blue": "assets/processed/blue-play-02.png",
+      "labels": "assets/processed/labels-02.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            663.7750833363859,
+            605.5954796879007
+          ],
+          "bbox": [
+            525,
+            460,
+            839,
+            802
+          ],
+          "area": 54598,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            1331.790759418344,
+            402.92598074370204
+          ],
+          "bbox": [
+            1124,
+            285,
+            1584,
+            562
+          ],
+          "area": 65537,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            2085.836123011812,
+            466.65738122907743
+          ],
+          "bbox": [
+            1919,
+            344,
+            2282,
+            637
+          ],
+          "area": 57653,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            2521.765690790124,
+            798.0754344001423
+          ],
+          "bbox": [
+            2415,
+            636,
+            2633,
+            1022
+          ],
+          "area": 50587,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            2109.852820436185,
+            1140.2663261807857
+          ],
+          "bbox": [
+            1810,
+            983,
+            2390,
+            1391
+          ],
+          "area": 113760,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            1181.6849075379384,
+            1260.9807446720292
+          ],
+          "bbox": [
+            869,
+            1033,
+            1485,
+            1519
+          ],
+          "area": 120591,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            540.6830217536768,
+            1016.8026328367177
+          ],
+          "bbox": [
+            376,
+            840,
+            694,
+            1222
+          ],
+          "area": 73229,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.30445157891266916,
+      "assignment_margin": 5.4066368772878315,
+      "cut_reassigned_pixels": 2
+    },
+    {
+      "index": 3,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-03.png",
+      "blue": "assets/processed/blue-play-03.png",
+      "labels": "assets/processed/labels-03.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            836.9182592569309,
+            515.7452850946124
+          ],
+          "bbox": [
+            661,
+            334,
+            1052,
+            749
+          ],
+          "area": 63628,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            1604.84321449675,
+            409.54710318241933
+          ],
+          "bbox": [
+            1356,
+            290,
+            1856,
+            567
+          ],
+          "area": 71078,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            2301.523047752292,
+            566.9317219542727
+          ],
+          "bbox": [
+            2116,
+            435,
+            2471,
+            769
+          ],
+          "area": 54322,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            2485.031985433991,
+            959.3837029186369
+          ],
+          "bbox": [
+            2302,
+            799,
+            2671,
+            1192
+          ],
+          "area": 73596,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            1820.4492776603242,
+            1203.8466613812543
+          ],
+          "bbox": [
+            1505,
+            1044,
+            2101,
+            1442
+          ],
+          "area": 113521,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            883.4864191650045,
+            1199.0306648009764
+          ],
+          "bbox": [
+            648,
+            988,
+            1130,
+            1458
+          ],
+          "area": 100767,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            469.44447473937447,
+            874.4631275060144
+          ],
+          "bbox": [
+            357,
+            645,
+            564,
+            1142
+          ],
+          "area": 62350,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.3044205609179711,
+      "assignment_margin": 5.403810143761215,
+      "cut_reassigned_pixels": 1
+    },
+    {
+      "index": 4,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-04.png",
+      "blue": "assets/processed/blue-play-04.png",
+      "labels": "assets/processed/labels-04.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            1065.5757929435515,
+            429.5833793353627
+          ],
+          "bbox": [
+            865,
+            271,
+            1296,
+            621
+          ],
+          "area": 63403,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            1869.1307187424034,
+            433.3310266591038
+          ],
+          "bbox": [
+            1678,
+            319,
+            2066,
+            580
+          ],
+          "area": 61705,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            2470.1427748737487,
+            680.2896916806947
+          ],
+          "bbox": [
+            2355,
+            542,
+            2594,
+            845
+          ],
+          "area": 45148,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            2341.9392117706707,
+            1092.5690399081193
+          ],
+          "bbox": [
+            2087,
+            945,
+            2551,
+            1326
+          ],
+          "area": 96647,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            1520.338181461629,
+            1245.0286148516145
+          ],
+          "bbox": [
+            1184,
+            1094,
+            1819,
+            1474
+          ],
+          "area": 122384,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            671.342520625889,
+            1125.9246315789474
+          ],
+          "bbox": [
+            471,
+            936,
+            853,
+            1357
+          ],
+          "area": 87875,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            493.4728924785462,
+            733.8297156318358
+          ],
+          "bbox": [
+            351,
+            533,
+            650,
+            981
+          ],
+          "area": 59430,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.29103980960148546,
+      "assignment_margin": 5.678691426820098,
+      "cut_reassigned_pixels": 0
+    },
+    {
+      "index": 5,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-05.png",
+      "blue": "assets/processed/blue-play-05.png",
+      "labels": "assets/processed/labels-05.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            1319.2383757938212,
+            389.91754622296565
+          ],
+          "bbox": [
+            1115,
+            269,
+            1578,
+            553
+          ],
+          "area": 67553,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            2101.39383771125,
+            491.4209091385728
+          ],
+          "bbox": [
+            1927,
+            368,
+            2292,
+            670
+          ],
+          "area": 57219,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            2542.5501017339793,
+            805.0653798368655
+          ],
+          "bbox": [
+            2395,
+            636,
+            2657,
+            1021
+          ],
+          "area": 55537,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            2111.695810814518,
+            1190.7383245087012
+          ],
+          "bbox": [
+            1804,
+            1026,
+            2351,
+            1434
+          ],
+          "area": 109353,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            1215.3391246649612,
+            1223.66628833847
+          ],
+          "bbox": [
+            935,
+            994,
+            1469,
+            1486
+          ],
+          "area": 114539,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            520.2781725888325,
+            1008.6577845768722
+          ],
+          "bbox": [
+            374,
+            790,
+            653,
+            1267
+          ],
+          "area": 71905,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            638.8721950410481,
+            595.586118251928
+          ],
+          "bbox": [
+            497,
+            440,
+            832,
+            792
+          ],
+          "area": 60295,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.27905816762049085,
+      "assignment_margin": 5.624793161623676,
+      "cut_reassigned_pixels": 0
+    },
+    {
+      "index": 6,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-06.png",
+      "blue": "assets/processed/blue-play-06.png",
+      "labels": "assets/processed/labels-06.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            1574.4042245289845,
+            388.1530626443659
+          ],
+          "bbox": [
+            1299,
+            258,
+            1837,
+            537
+          ],
+          "area": 71866,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            2295.5439797711115,
+            572.4699111702215
+          ],
+          "bbox": [
+            2112,
+            445,
+            2473,
+            759
+          ],
+          "area": 60903,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            2480.4893892818786,
+            946.8185993111366
+          ],
+          "bbox": [
+            2272,
+            788,
+            2691,
+            1191
+          ],
+          "area": 81003,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            1828.5277300864743,
+            1254.3191677036243
+          ],
+          "bbox": [
+            1484,
+            1085,
+            2166,
+            1485
+          ],
+          "area": 126975,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            940.3019963428658,
+            1170.6243708409525
+          ],
+          "bbox": [
+            675,
+            988,
+            1167,
+            1384
+          ],
+          "area": 106094,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            467.65277844292257,
+            865.910301230784
+          ],
+          "bbox": [
+            364,
+            633,
+            575,
+            1145
+          ],
+          "area": 62643,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            807.281841886587,
+            509.19120891716096
+          ],
+          "bbox": [
+            589,
+            334,
+            1046,
+            728
+          ],
+          "area": 69798,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.27473331526886957,
+      "assignment_margin": 5.663827842315133,
+      "cut_reassigned_pixels": 1
+    },
+    {
+      "index": 7,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-07.png",
+      "blue": "assets/processed/blue-play-07.png",
+      "labels": "assets/processed/labels-07.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            1831.084736091298,
+            407.81125376446346
+          ],
+          "bbox": [
+            1627,
+            275,
+            2027,
+            560
+          ],
+          "area": 63090,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            2450.3675806777605,
+            670.9765321475892
+          ],
+          "bbox": [
+            2333,
+            538,
+            2562,
+            839
+          ],
+          "area": 44529,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            2343.965708147414,
+            1072.8489299289374
+          ],
+          "bbox": [
+            2084,
+            923,
+            2561,
+            1266
+          ],
+          "area": 96816,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            1522.1699773515063,
+            1260.9703621323679
+          ],
+          "bbox": [
+            1203,
+            1052,
+            1802,
+            1501
+          ],
+          "area": 123187,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            702.3752667980732,
+            1086.091941823441
+          ],
+          "bbox": [
+            497,
+            879,
+            890,
+            1351
+          ],
+          "area": 85739,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            521.609654517977,
+            710.9708642322427
+          ],
+          "bbox": [
+            405,
+            526,
+            669,
+            938
+          ],
+          "area": 56906,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            1036.618387429233,
+            432.74358684756675
+          ],
+          "bbox": [
+            831,
+            278,
+            1282,
+            626
+          ],
+          "area": 70831,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.2973703850859124,
+      "assignment_margin": 5.56065845517298,
+      "cut_reassigned_pixels": 0
+    },
+    {
+      "index": 8,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-08.png",
+      "blue": "assets/processed/blue-play-08.png",
+      "labels": "assets/processed/labels-08.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            2071.8905003253312,
+            480.97856237800073
+          ],
+          "bbox": [
+            1880,
+            356,
+            2261,
+            670
+          ],
+          "area": 58402,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 2,
+          "center": [
+            2533.377848660697,
+            817.3767726067407
+          ],
+          "bbox": [
+            2421,
+            643,
+            2644,
+            1036
+          ],
+          "area": 52042,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 3,
+          "center": [
+            2118.361872960606,
+            1187.4429825813143
+          ],
+          "bbox": [
+            1813,
+            1024,
+            2356,
+            1431
+          ],
+          "area": 105117,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 4,
+          "center": [
+            1223.6800706566917,
+            1230.6640256996398
+          ],
+          "bbox": [
+            911,
+            1059,
+            1478,
+            1457
+          ],
+          "area": 115488,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 5,
+          "center": [
+            533.7803695806681,
+            979.6646339729922
+          ],
+          "bbox": [
+            403,
+            769,
+            673,
+            1226
+          ],
+          "area": 70401,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 6,
+          "center": [
+            638.152707696981,
+            590.7471859864658
+          ],
+          "bbox": [
+            480,
+            437,
+            833,
+            773
+          ],
+          "area": 59543,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 7,
+          "center": [
+            1292.8470821899116,
+            385.31465955091954
+          ],
+          "bbox": [
+            1096,
+            267,
+            1547,
+            544
+          ],
+          "area": 65957,
+          "confidence": "needs-review",
+          "review": true
+        }
+      ],
+      "rotation_radians": 0.2966927716581522,
+      "assignment_margin": 5.485861148360903,
+      "cut_reassigned_pixels": 337
+    },
+    {
+      "index": 9,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-09.png",
+      "blue": "assets/processed/blue-play-09.png",
+      "labels": "assets/processed/labels-09.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            2273.597256229921,
+            565.8257705999827
+          ],
+          "bbox": [
+            2101,
+            443,
+            2448,
+            741
+          ],
+          "area": 57585,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            2475.3581855773446,
+            948.8206628657352
+          ],
+          "bbox": [
+            2274,
+            797,
+            2680,
+            1185
+          ],
+          "area": 79805,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            1832.9994950092714,
+            1256.8129798398234
+          ],
+          "bbox": [
+            1494,
+            1079,
+            2174,
+            1496
+          ],
+          "area": 126735,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            942.4113444112896,
+            1177.05637529999
+          ],
+          "bbox": [
+            656,
+            983,
+            1212,
+            1426
+          ],
+          "area": 109587,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            466.37341873784504,
+            874.4845932877763
+          ],
+          "bbox": [
+            361,
+            689,
+            568,
+            1082
+          ],
+          "area": 56047,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            799.7324013379933,
+            503.0447447762761
+          ],
+          "bbox": [
+            592,
+            332,
+            1039,
+            701
+          ],
+          "area": 66667,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            1553.1369176013804,
+            377.73964624676444
+          ],
+          "bbox": [
+            1283,
+            245,
+            1821,
+            535
+          ],
+          "area": 74176,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.27097812406080735,
+      "assignment_margin": 5.651360123648341,
+      "cut_reassigned_pixels": 0
+    },
+    {
+      "index": 10,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-10.png",
+      "blue": "assets/processed/blue-play-10.png",
+      "labels": "assets/processed/labels-10.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            2437.094224727805,
+            670.0469079485304
+          ],
+          "bbox": [
+            2321,
+            526,
+            2552,
+            824
+          ],
+          "area": 46474,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            2331.885424577241,
+            1067.6225278897884
+          ],
+          "bbox": [
+            2073,
+            915,
+            2547,
+            1282
+          ],
+          "area": 93493,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            1512.1335910758698,
+            1268.0296157666198
+          ],
+          "bbox": [
+            1198,
+            1063,
+            1792,
+            1511
+          ],
+          "area": 121827,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            683.4506022418715,
+            1087.0746710297292
+          ],
+          "bbox": [
+            506,
+            865,
+            874,
+            1344
+          ],
+          "area": 86178,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            494.96991474782885,
+            728.844649828699
+          ],
+          "bbox": [
+            348,
+            496,
+            660,
+            998
+          ],
+          "area": 62755,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            1025.0464274423016,
+            421.47828011381597
+          ],
+          "bbox": [
+            832,
+            281,
+            1267,
+            585
+          ],
+          "area": 63260,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            1831.0516198434723,
+            399.50516042530637
+          ],
+          "bbox": [
+            1629,
+            272,
+            2037,
+            551
+          ],
+          "area": 64142,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.2891739346431388,
+      "assignment_margin": 5.53703666588931,
+      "cut_reassigned_pixels": 0
+    },
+    {
+      "index": 11,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-11.png",
+      "blue": "assets/processed/blue-play-11.png",
+      "labels": "assets/processed/labels-11.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            2529.3693009412264,
+            819.667130515452
+          ],
+          "bbox": [
+            2412,
+            644,
+            2644,
+            1051
+          ],
+          "area": 51755,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 2,
+          "center": [
+            2100.7172626116826,
+            1188.320814529243
+          ],
+          "bbox": [
+            1784,
+            1011,
+            2351,
+            1446
+          ],
+          "area": 109464,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 3,
+          "center": [
+            1217.8506083763823,
+            1245.098433163984
+          ],
+          "bbox": [
+            900,
+            1085,
+            1488,
+            1481
+          ],
+          "area": 117115,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 4,
+          "center": [
+            517.2551220718035,
+            987.6506667054427
+          ],
+          "bbox": [
+            379,
+            792,
+            658,
+            1207
+          ],
+          "area": 68771,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 5,
+          "center": [
+            614.551065926656,
+            598.8963984992306
+          ],
+          "bbox": [
+            474,
+            448,
+            807,
+            801
+          ],
+          "area": 57838,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 6,
+          "center": [
+            1271.7613176897867,
+            391.2122093435669
+          ],
+          "bbox": [
+            1021,
+            263,
+            1538,
+            562
+          ],
+          "area": 70487,
+          "confidence": "motion-order-inferred",
+          "review": false
+        },
+        {
+          "id": 7,
+          "center": [
+            2074.830299881476,
+            470.17369420856943
+          ],
+          "bbox": [
+            1880,
+            344,
+            2274,
+            667
+          ],
+          "area": 61591,
+          "confidence": "motion-order-inferred",
+          "review": false
+        }
+      ],
+      "rotation_radians": 0.2915444045796285,
+      "assignment_margin": 5.511910089029761,
+      "cut_reassigned_pixels": 17
+    },
+    {
+      "index": 12,
+      "duration_ms": 500,
+      "white": "assets/processed/white-play-12.png",
+      "blue": "assets/processed/blue-play-12.png",
+      "labels": "assets/processed/labels-12.bin",
+      "sheep": [
+        {
+          "id": 1,
+          "center": [
+            2485.750263840777,
+            921.8439180044946
+          ],
+          "bbox": [
+            2253,
+            780,
+            2691,
+            1111
+          ],
+          "area": 80543,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 2,
+          "center": [
+            1838.4561436687864,
+            1256.2403489279213
+          ],
+          "bbox": [
+            1496,
+            1088,
+            2169,
+            1500
+          ],
+          "area": 126903,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 3,
+          "center": [
+            948.7232204432349,
+            1178.5116307244973
+          ],
+          "bbox": [
+            672,
+            969,
+            1207,
+            1444
+          ],
+          "area": 107302,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 4,
+          "center": [
+            466.91366441675024,
+            870.9147355356445
+          ],
+          "bbox": [
+            359,
+            646,
+            570,
+            1142
+          ],
+          "area": 58942,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 5,
+          "center": [
+            782.0764044618701,
+            511.37526584586004
+          ],
+          "bbox": [
+            549,
+            352,
+            1028,
+            733
+          ],
+          "area": 69267,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 6,
+          "center": [
+            1531.90510990991,
+            369.85725405405407
+          ],
+          "bbox": [
+            1317,
+            235,
+            1778,
+            527
+          ],
+          "area": 69375,
+          "confidence": "needs-review",
+          "review": true
+        },
+        {
+          "id": 7,
+          "center": [
+            2256.590411024451,
+            541.0686316729668
+          ],
+          "bbox": [
+            2080,
+            416,
+            2431,
+            713
+          ],
+          "area": 62697,
+          "confidence": "needs-review",
+          "review": true
+        }
+      ],
+      "rotation_radians": 0.2391804489233662,
+      "assignment_margin": 5.494462360460022,
+      "cut_reassigned_pixels": 275
+    }
+  ],
+  "playback_source_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "excluded_source_frames": [
+    13
+  ],
+  "exclusion_reason": "User requested continuous motion: endpoint ring positions repeat source frame 1",
+  "loop_next_local_id": [
+    5,
+    6,
+    7,
+    1,
+    2,
+    3,
+    4
+  ],
+  "loop_rotation_radians": 0.26971411401306256,
+  "identity_status": "inferred; visually review contact frames and loop; indistinguishable sheep are not physical ground truth"
+}
