@@ -1,3 +1,4 @@
+import {LOCAL_PRESET} from './local-preset.js';
 import {confirmVisualReset} from './confirm-reset.js';
 import {installColourControls} from './colour-controls.js';
 import {VISUAL_DEFAULTS} from './visual-defaults.js';
@@ -10,7 +11,7 @@ export function installVisualControls(){
   for(const [key,label,min,max,step]of fields){const wrap=document.createElement('label');wrap.textContent=label+' ';const input=document.createElement('input');input.type='range';input.id='visual-'+key;input.min=min;input.max=max;input.step=step;input.value=settings[key];const value=document.createElement('output');value.textContent=settings[key].toFixed(2);input.oninput=()=>{settings[key]=Math.max(min,Math.min(max,+input.value));value.textContent=settings[key].toFixed(2);};wrap.append(input,value);sliders.append(wrap);}
   document.querySelector('details').append(section);
   const legacy=document.getElementById('effects'),enabled=section.querySelector('#visualEnabled');enabled.checked=legacy.checked;enabled.onchange=()=>{legacy.checked=enabled.checked;};legacy.addEventListener('change',()=>{enabled.checked=legacy.checked;});
-  section.querySelector('#visualReset').onclick=async()=>{if(!await confirmVisualReset('Restore Visual Effects Default settings? Color grading will be retained.'))return;Object.assign(settings,VISUAL_DEFAULTS);for(const [key]of fields){const input=section.querySelector('#visual-'+key);input.value=settings[key];input.nextElementSibling.textContent=settings[key].toFixed(2);}legacy.checked=enabled.checked=true;document.getElementById('glow').value=.25;document.dispatchEvent(new Event('visual-config-change'));};
+  section.querySelector('#visualReset').onclick=async()=>{if(!await confirmVisualReset('Restore Visual Effects Default settings? Color grading will be retained.'))return;Object.assign(settings,VISUAL_DEFAULTS);for(const [key]of fields){const input=section.querySelector('#visual-'+key);input.value=settings[key];input.nextElementSibling.textContent=settings[key].toFixed(2);}legacy.checked=enabled.checked=true;document.getElementById('glow').value=LOCAL_PRESET.display.glow;document.dispatchEvent(new Event('visual-config-change'));};
   Object.defineProperty(settings,'applyValues',{value:values=>{Object.assign(settings,values);for(const [key]of fields){const input=section.querySelector('#visual-'+key);input.value=settings[key];input.nextElementSibling.textContent=settings[key].toFixed(2);}}});
   settings.colour=installColourControls(section);
   return settings;

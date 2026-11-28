@@ -1,1 +1,2 @@
-export const VISUAL_DEFAULTS=Object.freeze({whiteGlow:.48,blueGlow:.90,radius:6,scanlines:.24,noise:.12,chromatic:.10,bloom:.20,rim:.20,blackLevel:.98,edgeSoftness:1.1,glowIntensity:1.2,brightness:1.12,saturation:1.22,edgeThickness:.35});
+import {LOCAL_PRESET} from './local-preset.js';
+export const VISUAL_DEFAULTS=Object.freeze({...LOCAL_PRESET.visual});

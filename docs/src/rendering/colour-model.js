@@ -1,7 +1,8 @@
+import {LOCAL_PRESET} from './local-preset.js';
 export const LAYERS=['core','mid','edge','inner','outer'];
 export const PARAMETERS={hue:[-180,180,1,0],saturation:[0,2,.01,1],brightness:[0,2,.01,1],contrast:[0,2,.01,1],exposure:[-3,3,.05,0],highlights:[-1,1,.01,0],shadows:[-1,1,.01,0],temperature:[-1,1,.01,0],tint:[-1,1,.01,0]};
 const clone=x=>JSON.parse(JSON.stringify(x));
-export function colourDefaults(){const state={version:1,enabled:true};for(const [kind,colours]of [['white',['#fff3e4','#f6dfd5','#e6c9da','#e6c9da','#fff3e4']],['blue',['#9cc0ff','#647ffa','#4869fa','#4869fa','#647ffa']]]){state[kind]={coreShare:72,midShare:20,edgeShare:8,edgePosition:.08,midPosition:.28,softness:.16};LAYERS.forEach((name,i)=>{state[kind][name]={colour:colours[i]};for(const [key,v]of Object.entries(PARAMETERS))state[kind][name][key]=v[3];});}return state;}
+export function colourDefaults(){return clone(LOCAL_PRESET.colour);}
 export function validatePreset(raw){if(raw?.version!==1)throw Error('Unsupported preset version');const out=colourDefaults();out.enabled=raw.enabled!==false;for(const kind of ['white','blue']){const k=raw[kind];if(!k)throw Error('Missing '+kind);for(const key of ['coreShare','midShare','edgeShare','edgePosition','midPosition','softness']){const v=k[key],max=key.endsWith('Share')?100:1;if(!Number.isFinite(v)||v<0||v>max)throw Error('Invalid region parameters '+key);out[kind][key]=v;}if(k.coreShare+k.midShare+k.edgeShare<=0||k.edgePosition>=k.midPosition)throw Error('Invalid region ratio or position');for(const layer of LAYERS){const l=k[layer];if(!l||!/^#[0-9a-f]{6}$/i.test(l.colour))throw Error('Invalid color '+layer);out[kind][layer].colour=l.colour;for(const [p,[min,max]]of Object.entries(PARAMETERS)){if(!Number.isFinite(l[p])||l[p]<min||l[p]>max)throw Error('Invalid color grading parameters '+p);out[kind][layer][p]=l[p];}}}return out;}
 export const copyPreset=clone;
 const clamp=v=>Math.max(0,Math.min(1,v));
