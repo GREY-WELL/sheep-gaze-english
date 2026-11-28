@@ -1,5 +1,5 @@
-import {fitSpatialCorrection,correctPrediction} from './spatial-correction.js';
-import {fitHeadCompensation,compensateHead as applyHeadCompensation,summarizeHeadSamples,validationHeadPoseReady} from './head-compensation.js';
+import {fitSpatialCorrection,correctPrediction} from './spatial-correction.js?v=local-look-20261128';
+import {fitHeadCompensation,compensateHead as applyHeadCompensation,summarizeHeadSamples,validationHeadPoseReady} from './head-compensation.js?v=local-look-20261128';
 const SCREEN_POINTS=[[.12,.12],[.5,.12],[.88,.12],[.12,.5],[.5,.5],[.88,.5],[.12,.88],[.5,.88],[.88,.88]];
 const HEAD_STEPS=['Face the camera','Turn your head slightly left','Turn your head slightly right','Raise your head slightly','Lower your head slightly','Return your head to face the camera'];
 const median=a=>{const s=[...a].sort((a,b)=>a-b);return s[Math.floor(s.length/2)];};

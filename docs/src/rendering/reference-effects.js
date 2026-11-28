@@ -1,4 +1,4 @@
-import {tintGlowPixels} from './colour-model.js';
+import {tintGlowPixels} from './colour-model.js?v=local-look-20261128';
 const surface=(w,h)=>{const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;return {canvas,ctx:canvas.getContext('2d')};};
 export function referenceBackground(hex,blackLevel){
   if(!/^#[0-9a-f]{6}$/i.test(hex))return hex;

@@ -1,5 +1,5 @@
-import {confirmVisualReset} from './confirm-reset.js';
-import {SettingsStore,defaultSettings,validateSettings,SPOT_IDS} from './settings-model.js';
+import {confirmVisualReset} from './confirm-reset.js?v=local-look-20261128';
+import {SettingsStore,defaultSettings,validateSettings,SPOT_IDS} from './settings-model.js?v=local-look-20261128';
 export function installSettingsPanel({visual,spotlight,getShown,setShown,onDisplayChange,audio}){
  const $=id=>document.getElementById(id),section=document.createElement('section');section.className='all-visual-settings';section.innerHTML='<h4>All Visual Settings · All visual parameters</h4><div class="settings"><button id="saveAllSettings">Save Settings</button><label><input id="autoSaveSettings" type="checkbox" checked>Auto Save</label><button id="exportAllSettings">Export All JSON</button><label>Import All JSON <input id="importAllSettings" type="file" accept=".json,application/json"></label><button id="resetAllSettings">Reset to Default</button></div><p id="allSettingsStatus" class="hint" role="status"></p>';
  $('visualEffects').querySelector('summary').after(section);const message=t=>$('allSettingsStatus').textContent=t;let store;try{store=new SettingsStore(localStorage);}catch{}let timer,applying=false;

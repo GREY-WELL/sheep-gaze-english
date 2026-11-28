@@ -1,11 +1,11 @@
-import {contourField,gradeBody} from './colour-model.js';
+import {contourField,gradeBody} from './colour-model.js?v=local-look-20261128';
 // A revision is an immutable COMPLETE animation set. Never expose a missing
 // frame, a partly updated revision, or a raw-colour fallback during playback.
 export class ColourPipeline{
  constructor(){this.cache=new Map();this.current=null;this.currentRevision=null;this.desired=null;this.busy=false;this.ready=false;this.fields=new Map();this.waiters=[];}
  async initialize(frames,labels,width,height,settings,revision){this.sources=frames;this.labels=labels;this.width=width;this.height=height;this.desired={settings:JSON.parse(JSON.stringify(settings)),revision};
   const waiting=new Promise((resolve,reject)=>this.waiters.push({resolve,reject}));
-  try{this.worker=new Worker(new URL('./colour-worker.js',import.meta.url),{type:'module'});this.worker.onmessage=({data:m})=>{if(m.type==='ready'){this.ready=true;this.launch();}else if(m.type==='grade'){this.busy=false;if(m.revision===this.desired.revision)this.commit(m.frames,this.inFlight);this.launch();}else if(m.type==='error')this.failover(m.error);};this.worker.onerror=()=>this.failover('Color Grading Worker Unavailable');
+  try{this.worker=new Worker(new URL('./colour-worker.js?v=local-look-20261128',import.meta.url),{type:'module'});this.worker.onmessage=({data:m})=>{if(m.type==='ready'){this.ready=true;this.launch();}else if(m.type==='grade'){this.busy=false;if(m.revision===this.desired.revision)this.commit(m.frames,this.inFlight);this.launch();}else if(m.type==='error')this.failover(m.error);};this.worker.onerror=()=>this.failover('Color Grading Worker Unavailable');
    const copies=frames.map(pair=>pair.map(f=>new Uint8ClampedArray(f.data)));this.worker.postMessage({type:'init',frames:copies,labels,width,height},copies.flat().map(p=>p.buffer));
   }catch{this.ready=true;this.launch();}return waiting;
  }

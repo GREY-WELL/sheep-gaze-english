@@ -1,7 +1,7 @@
-import {LOCAL_PRESET} from './local-preset.js';
-import {AUDIO_DEFAULTS,validateAudioSettings} from '../audio/audio-config.js';
-import {VISUAL_DEFAULTS} from './visual-defaults.js';
-import {colourDefaults,validatePreset,LAYERS,PARAMETERS} from './colour-model.js';
+import {LOCAL_PRESET} from './local-preset.js?v=local-look-20261128';
+import {AUDIO_DEFAULTS,validateAudioSettings} from '../audio/audio-config.js?v=local-look-20261128';
+import {VISUAL_DEFAULTS} from './visual-defaults.js?v=local-look-20261128';
+import {colourDefaults,validatePreset,LAYERS,PARAMETERS} from './colour-model.js?v=local-look-20261128';
 export const SETTINGS_KEY='pasture-visual-settings-local-20261128-v1',MIGRATION_KEY='pasture-visual-migration-local-20261128-v1';
 export const SPOT_DEFAULTS={...LOCAL_PRESET.spotlight};
 export const VISUAL_RANGES={brightness:[.7,1.5],saturation:[0,2],edgeThickness:[0,1],edgeSoftness:[0,2],glowIntensity:[0,2],whiteGlow:[0,1.2],blueGlow:[0,1.5],radius:[0,14],scanlines:[0,.5],noise:[0,.3],chromatic:[0,.35],bloom:[0,.6],rim:[0,.5],blackLevel:[0,1]};

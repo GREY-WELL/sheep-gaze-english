@@ -1,4 +1,4 @@
-import {GazeRegression} from './regression.js';
+import {GazeRegression} from './regression.js?v=local-look-20261128';
 const median=a=>{const s=[...a].sort((a,b)=>a-b);return s[Math.floor(s.length/2)];};
 export class Calibrator {
   constructor(overlay,status,onDone){this.overlay=overlay;this.status=status;this.onDone=onDone;this.invalidate();}

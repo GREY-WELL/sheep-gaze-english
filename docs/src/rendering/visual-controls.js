@@ -1,8 +1,8 @@
-import {LOCAL_PRESET} from './local-preset.js';
-import {confirmVisualReset} from './confirm-reset.js';
-import {installColourControls} from './colour-controls.js';
-import {VISUAL_DEFAULTS} from './visual-defaults.js';
-export {VISUAL_DEFAULTS} from './visual-defaults.js';
+import {LOCAL_PRESET} from './local-preset.js?v=local-look-20261128';
+import {confirmVisualReset} from './confirm-reset.js?v=local-look-20261128';
+import {installColourControls} from './colour-controls.js?v=local-look-20261128';
+import {VISUAL_DEFAULTS} from './visual-defaults.js?v=local-look-20261128';
+export {VISUAL_DEFAULTS} from './visual-defaults.js?v=local-look-20261128';
 export function installVisualControls(){
   const settings={...VISUAL_DEFAULTS},section=document.createElement('details');section.className='visual-effects';section.id='visualEffects';
   section.innerHTML='<summary>Visual Effects</summary><div class="settings"><label><input id="visualEnabled" type="checkbox" checked>Enable All Visual Effects</label><button id="visualReset">Reset Visual Effects to Default</button></div><div class="settings" id="visualSliders"></div><p id="visualStatus" class="hint">Preparing visual cache…</p><p class="hint">Warm white bodies and vivid blue with fine edges, scanlines, subtle grain and screen-edge tint. Brightness, saturation, edge width, softness and glow are independent. Spotlight and interaction remain independent.</p>';

@@ -1,4 +1,4 @@
-import {LOCAL_PRESET} from './local-preset.js';
+import {LOCAL_PRESET} from './local-preset.js?v=local-look-20261128';
 export const LAYERS=['core','mid','edge','inner','outer'];
 export const PARAMETERS={hue:[-180,180,1,0],saturation:[0,2,.01,1],brightness:[0,2,.01,1],contrast:[0,2,.01,1],exposure:[-3,3,.05,0],highlights:[-1,1,.01,0],shadows:[-1,1,.01,0],temperature:[-1,1,.01,0],tint:[-1,1,.01,0]};
 const clone=x=>JSON.parse(JSON.stringify(x));

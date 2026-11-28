@@ -1,5 +1,5 @@
-import {HeadControlModel} from './head-control-model.js';
-import {captureDecision,freshCalibrationFrame} from './capture-policy.js';
+import {HeadControlModel} from './head-control-model.js?v=local-look-20261128';
+import {captureDecision,freshCalibrationFrame} from './capture-policy.js?v=local-look-20261128';
 const POINTS=[[.10,.10],[.5,.10],[.90,.10],[.10,.5],[.5,.5],[.90,.5],[.10,.90],[.5,.90],[.90,.90]];
 const VALIDATION_POINTS=[[.12,.12],[.52,.12],[.88,.12],[.12,.48],[.52,.48],[.88,.52],[.12,.88],[.48,.88],[.88,.88]];
 const median=a=>{const s=[...a].sort((a,b)=>a-b);return s[Math.floor(s.length/2)];};

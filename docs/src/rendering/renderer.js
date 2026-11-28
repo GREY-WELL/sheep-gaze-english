@@ -1,9 +1,9 @@
-import {ColourPipeline} from './colour-pipeline.js';
-import {fitRect} from '../tracking/core.js';
-import {splitSheepPixels} from './composite.js';
-import {FrameGrader} from './frame-grader.js';
-import {ReferenceEffects,referenceBackground} from './reference-effects.js';
-import {VISUAL_DEFAULTS} from './visual-controls.js';
+import {ColourPipeline} from './colour-pipeline.js?v=local-look-20261128';
+import {fitRect} from '../tracking/core.js?v=local-look-20261128';
+import {splitSheepPixels} from './composite.js?v=local-look-20261128';
+import {FrameGrader} from './frame-grader.js?v=local-look-20261128';
+import {ReferenceEffects,referenceBackground} from './reference-effects.js?v=local-look-20261128';
+import {VISUAL_DEFAULTS} from './visual-controls.js?v=local-look-20261128';
 export const SHEEP_ZOOM=1.20;
 export async function checkedBytes(path,hash){const response=await fetch(path);if(!response.ok)throw Error(`Read failed: ${path}`);const bytes=await response.arrayBuffer();if(hash){const h=await crypto.subtle.digest('SHA-256',bytes);const value=[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('');if(value!==hash)throw Error(`Files do not match manifest: ${path}, Rerun preprocessing`);}return bytes;}
 export class Renderer {

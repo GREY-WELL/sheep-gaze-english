@@ -1,14 +1,14 @@
-import {defaultEyes} from '../tracking/default-mapping.js';
+import {defaultEyes} from '../tracking/default-mapping.js?v=local-look-20261128';
 // WebGazer 3.5.3 adapter. Screen predictions come exclusively from WebGazer's
 // eye-patch ridge regression. Pointer events are never a prediction source.
-import {estimateHeadPose} from '../tracking/head-pose.js';
-import {eyeGeometry} from '../interaction/blink.js';
-import {observeFaceDetector} from './face-observer.js';
+import {estimateHeadPose} from '../tracking/head-pose.js?v=local-look-20261128';
+import {eyeGeometry} from '../interaction/blink.js?v=local-look-20261128';
+import {observeFaceDetector} from './face-observer.js?v=local-look-20261128';
 let libraryPromise;
 export function loadWebGazer(){
   if(window.webgazer)return Promise.resolve(window.webgazer);
   return libraryPromise??=new Promise((resolve,reject)=>{
-    const script=document.createElement('script');script.src=new URL('../../vendor/webgazer/webgazer.js',import.meta.url).href;
+    const script=document.createElement('script');script.src=new URL('../../vendor/webgazer/webgazer.js?v=local-look-20261128',import.meta.url).href;
     script.onload=()=>window.webgazer?resolve(window.webgazer):reject(Error('WebGazer Script does not export webgazer'));
     script.onerror=()=>{libraryPromise=null;reject(Error('WebGazer.js Failed to load; check vendor/webgazer folder'));};
     document.head.append(script);
