@@ -1,4 +1,4 @@
-import {LOCAL_PRESET} from './local-preset.js?v=local-look-20261128';
+import {LOCAL_PRESET} from './local-preset.js?v=blink-fix-20261208';
 export const LAYERS=['core','mid','edge','inner','outer'];
 export const PARAMETERS={hue:[-180,180,1,0],saturation:[0,2,.01,1],brightness:[0,2,.01,1],contrast:[0,2,.01,1],exposure:[-3,3,.05,0],highlights:[-1,1,.01,0],shadows:[-1,1,.01,0],temperature:[-1,1,.01,0],tint:[-1,1,.01,0]};
 const clone=x=>JSON.parse(JSON.stringify(x));
@@ -22,4 +22,4 @@ const smooth=(a,b,x)=>{const t=clamp((x-a)/Math.max(.001,b-a));return t*t*(3-2*t
 export function gradeBody(source,field,settings){const out=new Uint8ClampedArray(source),lut=Object.fromEntries(LAYERS.map(k=>[k,colourLUT(settings[k])])),s=Math.max(.005,settings.softness/2);
  for(let p=0;p<field.length;p++){const i=p*4;if(!source[i+3])continue;const d=field[p]/255,mid=smooth(settings.edgePosition-s,settings.edgePosition+s,d),core=smooth(settings.midPosition-s,settings.midPosition+s,d),light=Math.max(source[i],source[i+1],source[i+2]),j=light*3,inner=(1-smooth(0, .28,d))*.24;
  for(let c=0;c<3;c++){const v=(lut.edge[j+c]*(1-mid)+lut.mid[j+c]*mid)*(1-core)+lut.core[j+c]*core;out[i+c]=v*(1-inner)+lut.inner[j+c]*inner;}}return out;}
-export function tintGlowPixels(pixels,layer){const out=new Uint8ClampedArray(pixels),lut=colourLUT(layer);for(let i=0;i<out.length;i+=4)if(out[i+3]){const j=Math.max(pixels[i],pixels[i+1],pixels[i+2])*3;out[i]=lut[j];out[i+1]=lut[j+1];out[i+2]=lut[j+2];}return out;}
+export function tintGlowPixels(pixels,layer,inPlace=false){const out=inPlace?pixels:new Uint8ClampedArray(pixels),lut=colourLUT(layer);for(let i=0;i<out.length;i+=4)if(out[i+3]){const j=Math.max(pixels[i],pixels[i+1],pixels[i+2])*3;out[i]=lut[j];out[i+1]=lut[j+1];out[i+2]=lut[j+2];}return out;}

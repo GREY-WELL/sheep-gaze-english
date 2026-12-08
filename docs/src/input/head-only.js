@@ -1,7 +1,7 @@
 import {FaceLandmarker,FilesetResolver} from '../../vendor/vision_bundle.mjs';
-import {headSample} from '../tracking/head-pose.js?v=local-look-20261128';
-import {eyeGeometry} from '../interaction/blink.js?v=local-look-20261128';
-export {HeadControlCalibrator as Calibrator} from '../calibration/head-control-calibrator.js?v=local-look-20261128';
+import {headSample} from '../tracking/head-pose.js?v=blink-fix-20261208';
+import {eyeGeometry} from '../interaction/blink.js?v=blink-fix-20261208';
+export {HeadControlCalibrator as Calibrator} from '../calibration/head-control-calibrator.js?v=blink-fix-20261208';
 
 export class Input {
   constructor(onSample,onStatus){this.onSample=onSample;this.onStatus=onStatus;this.running=false;this.paused=false;this.generation=0;this.latest=null;this.quality=null;this.predictionCount=0;this.delegate='Not initialized';this.lastInferenceMs=0;this.fps=0;}

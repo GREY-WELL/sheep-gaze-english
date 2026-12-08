@@ -1,5 +1,5 @@
-import {WebGazerInput} from './webgazer.js?v=local-look-20261128';
-import {WebGazerCalibrator} from '../calibration/webgazer-calibrator.js?v=local-look-20261128';
+import {WebGazerInput} from './webgazer.js?v=blink-fix-20261208';
+import {WebGazerCalibrator} from '../calibration/webgazer-calibrator.js?v=blink-fix-20261208';
 export class Input extends WebGazerInput {
   constructor(onSample,onStatus){super(onSample,onStatus,{measureHead:false});}
 }

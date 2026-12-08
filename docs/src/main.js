@@ -1,25 +1,25 @@
-import {BackgroundMusic} from './audio/background-music.js?v=local-look-20261128';
-import {installAudioPanel} from './audio/audio-panel.js?v=local-look-20261128';
-import {SPOT_DEFAULTS} from './rendering/settings-model.js?v=local-look-20261128';
-import {installSettingsPanel} from './rendering/settings-panel.js?v=local-look-20261128';
-import {defaultHead} from './tracking/default-mapping.js?v=local-look-20261128';
-import {frameAt,mapPoint,hit,assistedHit,TargetState,globalId} from './tracking/core.js?v=local-look-20261128';
-import {interactionInput} from './tracking/interaction-input.js?v=local-look-20261128';
-import {Renderer,SHEEP_ZOOM} from './rendering/renderer.js?v=local-look-20261128';
-import {GazeFilter} from './input/gaze-filter.js?v=local-look-20261128';
-import {VisibilitySession} from './input/visibility-session.js?v=local-look-20261128';
-import {headDiagnostics} from './calibration/head-diagnostics.js?v=local-look-20261128';
-import {BlinkDetector} from './interaction/blink.js?v=local-look-20261128';
-import {RevealSession} from './interaction/reveal.js?v=local-look-20261128';
-import {Spotlight} from './interaction/spotlight.js?v=local-look-20261128';
-import {installInteractionPanel} from './interaction/panel.js?v=local-look-20261128';
-import {applyBlinkSensitivity,spotlightVisual} from './interaction/controls.js?v=local-look-20261128';
-import {installVisualControls} from './rendering/visual-controls.js?v=local-look-20261128';
-import {InteractionStartGate} from './interaction/start-gate.js?v=local-look-20261128';
+import {BackgroundMusic} from './audio/background-music.js?v=blink-fix-20261208';
+import {installAudioPanel} from './audio/audio-panel.js?v=blink-fix-20261208';
+import {SPOT_DEFAULTS} from './rendering/settings-model.js?v=blink-fix-20261208';
+import {installSettingsPanel} from './rendering/settings-panel.js?v=blink-fix-20261208';
+import {defaultHead} from './tracking/default-mapping.js?v=blink-fix-20261208';
+import {frameAt,mapPoint,hit,assistedHit,TargetState,globalId} from './tracking/core.js?v=blink-fix-20261208';
+import {interactionInput} from './tracking/interaction-input.js?v=blink-fix-20261208';
+import {Renderer,SHEEP_ZOOM} from './rendering/renderer.js?v=blink-fix-20261208';
+import {GazeFilter} from './input/gaze-filter.js?v=blink-fix-20261208';
+import {VisibilitySession} from './input/visibility-session.js?v=blink-fix-20261208';
+import {headDiagnostics} from './calibration/head-diagnostics.js?v=blink-fix-20261208';
+import {BlinkDetector} from './interaction/blink.js?v=blink-fix-20261208';
+import {RevealSession} from './interaction/reveal.js?v=blink-fix-20261208';
+import {Spotlight} from './interaction/spotlight.js?v=blink-fix-20261208';
+import {installInteractionPanel} from './interaction/panel.js?v=blink-fix-20261208';
+import {applyBlinkSensitivity,spotlightVisual} from './interaction/controls.js?v=blink-fix-20261208';
+import {installVisualControls} from './rendering/visual-controls.js?v=blink-fix-20261208';
+import {InteractionStartGate} from './interaction/start-gate.js?v=blink-fix-20261208';
 const CONTROL_MODE=document.documentElement.dataset.control||'combined';
 const HEAD_ONLY=CONTROL_MODE==='head',EYES_ONLY=CONTROL_MODE==='eyes',COMBINED=CONTROL_MODE==='combined';
 const CONTROL_LABEL=HEAD_ONLY?'Head pointing':'Eye Gaze';
-const controllers=HEAD_ONLY?await import('./input/head-only.js?v=local-look-20261128'):EYES_ONLY?await import('./input/eye-only.js?v=local-look-20261128'):await Promise.all([import('./input/webgazer.js?v=local-look-20261128'),import('./calibration/webgazer-calibrator.js?v=local-look-20261128')]).then(([a,b])=>({Input:a.WebGazerInput,Calibrator:b.WebGazerCalibrator}));
+const controllers=HEAD_ONLY?await import('./input/head-only.js?v=blink-fix-20261208'):EYES_ONLY?await import('./input/eye-only.js?v=blink-fix-20261208'):await Promise.all([import('./input/webgazer.js?v=blink-fix-20261208'),import('./calibration/webgazer-calibrator.js?v=blink-fix-20261208')]).then(([a,b])=>({Input:a.WebGazerInput,Calibrator:b.WebGazerCalibrator}));
 const {Input:InputClass,Calibrator:CalibratorClass}=controllers;
 const $=id=>document.getElementById(id),status=text=>$('status').textContent=text;
 installInteractionPanel(CONTROL_MODE);
@@ -121,7 +121,8 @@ try{
     if(!running)return;const elapsed=now-start,inspection=Math.max(0,Math.min(manifest.frame_count,+$('inspectFrame').value||0)),index=inspection?inspection-1:frameAt(manifest,elapsed),cycle=Math.floor(elapsed/manifest.total_ms),rect=renderer.resize();
     if(lastRaf){const fps=1000/Math.max(1,now-lastRaf);rafFPS=rafFPS?rafFPS*.9+fps*.1:fps;}lastRaf=now;
     let faceFresh=!!camera?.running&&!!faceSample&&now-faceSample.time<=500,faceDetected=faceFresh&&faceSample.faceDetected;
-    if(!faceFresh)blink.update(null);
+    // BlinkDetector owns observation gaps. A render frame is not a new camera
+    // observation and must not reset an open/closed sequence between samples.
     if(reveals.presence(faceDetected,now)){startGate.wait();resetInteraction();faceFresh=false;faceDetected=false;calibrator.invalidate();clearCoordinates();headTrialActive=false;if(mode!=='mouse')mode='diagnostic';status('Consecutive10seconds without a viewer; interaction reset. Calibrate or select Skip Calibration Start the next round.');camera?.resetCalibration?.().catch(e=>status(`Failed to clear previous viewer model: ${e.message}, Restart the camera`));}
     const calibrationBusy=calibrator.active||startGate.phase==='calibrating',canInteract=startGate.running&&!calibrationBusy&&!!camera?.running,mouseDebug=mode==='mouse'&&!calibrationBusy;
     $('skipCalibration').disabled=!camera?.running||$('camera').disabled||startGate.running;syncMusic();

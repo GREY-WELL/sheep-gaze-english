@@ -11,12 +11,20 @@ export function eyeGeometry(points,time,{faceDetected=!!points,usable=!!points}=
 }
 export class BlinkDetector{
   constructor(options={}){this.options={threshold:.18,hysteresis:.04,minClosed:40,maxClosed:800,cooldown:650,maxGap:450,auto:false,closeRatio:.62,reopenRatio:.78,deepRatio:.48,openHold:80,...options};this.reset();}
-  reset(){this.phase='unknown';this.lastTime=null;this.openSince=null;this.closedAt=null;this.lastEvent=-Infinity;this.eyeState='Unknown';this.baseline=[];this.recent=[];this.localOpen=null;this.thresholds=null;this.closedMinimum=null;this.deepClosure=false;this.reacquire=false;this.reason='Waiting for real eyelid data';}
+  reset(){this.phase='unknown';this.lastTime=null;this.sampleIntervals=[];this.openSince=null;this.closedAt=null;this.lastEvent=-Infinity;this.eyeState='Unknown';this.baseline=[];this.recent=[];this.localOpen=null;this.thresholds=null;this.closedMinimum=null;this.deepClosure=false;this.reacquire=false;this.reason='Waiting for real eyelid data';}
   update(sample){
     const t=sample?.time,o=this.options;
-    if(!sample?.valid||!sample.faceDetected||!Number.isFinite(t)||![sample.left,sample.right].every(v=>Number.isFinite(v)&&v>=0&&v<1)){this.phase='unknown';this.closedAt=null;this.closedMinimum=null;this.deepClosure=false;this.openSince=null;this.lastTime=null;this.recent=[];this.eyeState='Unknown';this.reason=sample?.reason||(!sample?.faceDetected?'No face detected':'Invalid eyelid landmarks');return false;}
+    if(!sample?.valid||!sample.faceDetected||!Number.isFinite(t)||![sample.left,sample.right].every(v=>Number.isFinite(v)&&v>=0&&v<1)){this.phase='unknown';this.closedAt=null;this.closedMinimum=null;this.deepClosure=false;this.openSince=null;this.lastTime=null;this.sampleIntervals=[];this.recent=[];this.eyeState='Unknown';this.reason=sample?.reason||(!sample?.faceDetected?'No face detected':'Invalid eyelid landmarks');return false;}
     if(this.lastTime!==null&&t<=this.lastTime)return false;
-    const interrupted=this.lastTime!==null&&t-this.lastTime>o.maxGap;
+    // A sustained 2fps stream has 500ms between real camera observations.
+    // Learn cadence from past samples; a single stall must not expand its own
+    // deadline. Real dropouts and invalid samples still cancel a partial blink.
+    const interval=this.lastTime===null?null:t-this.lastTime;
+    const intervals=[...this.sampleIntervals].sort((a,b)=>a-b);
+    const cadence=intervals.length?intervals[Math.floor(intervals.length/2)]:0;
+    const gapLimit=Math.max(o.maxGap,Math.min(750,cadence*1.6));
+    const interrupted=interval!==null&&interval>gapLimit;
+    if(interval!==null){if(interval<=750){this.sampleIntervals.push(interval);if(this.sampleIntervals.length>9)this.sampleIntervals.shift();}else this.sampleIntervals=[];}
     if(interrupted){this.phase='unknown';this.closedAt=null;this.closedMinimum=null;this.deepClosure=false;this.openSince=null;this.recent=[];}
     this.lastTime=t;
     this.recent.push(sample);this.recent=this.recent.filter(s=>t-s.time<=350);

@@ -1,4 +1,4 @@
-import {buildHeadGrid,projectHeadGrid} from './head-grid-map.js?v=local-look-20261128';
+import {buildHeadGrid,projectHeadGrid} from './head-grid-map.js?v=blink-fix-20261208';
 const median=a=>{const s=[...a].sort((a,b)=>a-b);return s[Math.floor(s.length/2)];};
 export class HeadControlModel {
   train(groups,width,height){

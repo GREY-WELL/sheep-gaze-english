@@ -1,2 +1,2 @@
-import {LOCAL_PRESET} from './local-preset.js?v=local-look-20261128';
+import {LOCAL_PRESET} from './local-preset.js?v=blink-fix-20261208';
 export const VISUAL_DEFAULTS=Object.freeze({...LOCAL_PRESET.visual});

@@ -1,4 +1,4 @@
-import {AUDIO_DEFAULTS,validateAudioSettings,musicEligible,softenLoopEdges} from './audio-config.js?v=local-look-20261128';
+import {AUDIO_DEFAULTS,validateAudioSettings,musicEligible,softenLoopEdges} from './audio-config.js?v=blink-fix-20261208';
 export const MUSIC_SOURCES=['../../assets/audio/background.mp3','../../assets/audio/background.wav'].map(p=>new URL(p,import.meta.url).href);
 export class BackgroundMusic{
  constructor({createContext,fetcher=(...args)=>globalThis.fetch(...args),setTimer=(...args)=>globalThis.setTimeout(...args),clearTimer=(...args)=>globalThis.clearTimeout(...args),onStatus=()=>{}}={}){this.createContext=createContext||(()=>{const C=globalThis.AudioContext||globalThis.webkitAudioContext;if(!C)throw Error('Browser does not supportWeb Audio, UseChrome');return new C({latencyHint:'playback'});});Object.assign(this,{fetcher,setTimer,clearTimer,onStatus});this.settings={...AUDIO_DEFAULTS};this.session={camera:false,formal:false,fullscreen:false,calibrating:false,hidden:false,ended:true};this.offset=0;this.phase='waiting';this.error='';this.envelope={from:0,to:0,start:0,end:0};this.pendingReset=false;this.destroyed=false;}

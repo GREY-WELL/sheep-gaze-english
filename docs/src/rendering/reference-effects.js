@@ -1,4 +1,4 @@
-import {tintGlowPixels} from './colour-model.js?v=local-look-20261128';
+import {tintGlowPixels} from './colour-model.js?v=blink-fix-20261208';
 const surface=(w,h)=>{const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;return {canvas,ctx:canvas.getContext('2d')};};
 export function referenceBackground(hex,blackLevel){
   if(!/^#[0-9a-f]{6}$/i.test(hex))return hex;
@@ -39,7 +39,7 @@ export class ReferenceEffects{
   prepareGlowColours(colours,stamp){
     this.colourGlowActive=!!colours;if(!colours)return;
     const key=stamp+':'+colours.revision;if(key===this.colourGlowKey)return;
-    this.colourGlow??={};for(const name of ['whiteSoft','whiteBloom','blueSoft','blueBloom']){const source=this[name],layer=colours.settings[name.startsWith('white')?'white':'blue'].outer;const target=this.colourGlow[name]??=surface(this.width,this.height);const pixels=source.ctx.getImageData(0,0,this.width,this.height);pixels.data.set(tintGlowPixels(pixels.data,layer));target.ctx.putImageData(pixels,0,0);}
+    this.colourGlow??={};for(const name of ['whiteSoft','whiteBloom','blueSoft','blueBloom']){const source=this[name],layer=colours.settings[name.startsWith('white')?'white':'blue'].outer;const target=this.colourGlow[name]??=surface(this.width,this.height);const pixels=source.ctx.getImageData(0,0,this.width,this.height);tintGlowPixels(pixels.data,layer,true);target.ctx.putImageData(pixels,0,0);}
     this.colourGlowKey=key;
   }
   drawGlow(ctx,fit,settings,gain,whiteCount,blueCount){

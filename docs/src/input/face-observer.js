@@ -1,4 +1,4 @@
-import {eyeGeometry} from '../interaction/blink.js?v=local-look-20261128';
+import {eyeGeometry} from '../interaction/blink.js?v=blink-fix-20261208';
 // Observe the EXISTING detector before WebGazer crops eye patches. No extra
 // estimateFaces call, camera, model, gaze prediction or screen labels.
 export function observeFaceDetector(detector,onFace,isActive,now=()=>performance.now()){
